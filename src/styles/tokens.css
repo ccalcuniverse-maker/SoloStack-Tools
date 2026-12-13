@@ -1,0 +1,223 @@
+/* Self-hosted Manrope font faces */
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/manrope-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/manrope-latin-500-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/manrope-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/manrope-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/manrope-latin-800-normal.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* Brand & semantic palette (WCAG AA compliant) */
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-primary-text: #4338CA;
+  --color-primary-soft: #EEF2FF;
+  --color-on-primary: #FFFFFF;
+
+  --color-accent: #10B981;
+  --color-accent-hover: #059669;
+  --color-accent-text: #047857;
+  --color-accent-soft: #ECFDF5;
+  --color-on-accent: #0B1B3A;
+
+  /* Neutral gray scale */
+  --gray-50: #F8FAFC;
+  --gray-100: #F1F5F9;
+  --gray-200: #E2E8F0;
+  --gray-300: #CBD5E1;
+  --gray-400: #94A3B8;
+  --gray-500: #64748B;
+  --gray-600: #475569;
+  --gray-700: #334155;
+  --gray-800: #1E293B;
+  --gray-900: #0F172A;
+  --gray-950: #071126;
+
+  /* Surfaces & ink */
+  --color-bg: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F1F5F9;
+  --color-surface-elevated: #FFFFFF;
+  --color-text: #0B1B3A;
+  --color-text-muted: #475569;
+  --color-text-subtle: #526277;
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  /* Semantic statuses */
+  --color-success: #047857;
+  --color-success-bg: #ECFDF5;
+  --color-success-border: #A7F3D0;
+
+  --color-warning: #B45309;
+  --color-warning-bg: #FFFBEB;
+  --color-warning-border: #FDE68A;
+
+  --color-danger: #B91C1C;
+  --color-danger-bg: #FEF2F2;
+  --color-danger-border: #FECACA;
+
+  /* 4px / 8px spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radii & layout */
+  --radius-sm: 6px;
+  --radius-base: 10px;
+  --measure-reading: 70ch;
+  --container-max: 72rem;
+
+  /* Fonts */
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Motion */
+  --ease-calm: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #4F46E5;
+    --color-primary-hover: #6366F1;
+    --color-primary-text: #A5B4FC;
+    --color-primary-soft: #1E1B4B;
+    --color-on-primary: #FFFFFF;
+
+    --color-accent: #10B981;
+    --color-accent-hover: #34D399;
+    --color-accent-text: #34D399;
+    --color-accent-soft: #064E3B;
+    --color-on-accent: #0B1B3A;
+
+    --color-bg: #071126;
+    --color-surface: #0B1B3A;
+    --color-surface-subtle: #11254A;
+    --color-surface-elevated: #0F2145;
+    --color-text: #F8FAFC;
+    --color-text-muted: #CBD5E1;
+    --color-text-subtle: #94A3B8;
+    --color-border: #1E335C;
+    --color-border-strong: #2E4A80;
+
+    --color-success: #34D399;
+    --color-success-bg: #064E3B;
+    --color-success-border: #059669;
+
+    --color-warning: #FBBF24;
+    --color-warning-bg: #451A03;
+    --color-warning-border: #B45309;
+
+    --color-danger: #FCA5A5;
+    --color-danger-bg: #450A0A;
+    --color-danger-border: #B91C1C;
+  }
+}
+
+/* Type scale with tight heading tracking */
+.type-display {
+  font-size: clamp(2rem, 4.2vw, 3.125rem);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+  text-wrap: balance;
+}
+
+.type-h1 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--color-text);
+  text-wrap: balance;
+}
+
+.type-h2 {
+  font-size: clamp(1.375rem, 2.2vw, 1.875rem);
+  line-height: 1.22;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+  text-wrap: balance;
+}
+
+.type-h3 {
+  font-size: 1.1875rem;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--color-text);
+}
+
+.type-h4 {
+  font-size: 1rem;
+  line-height: 1.35;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+}
+
+.type-body {
+  font-size: 1rem;
+  line-height: 1.65;
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.type-small {
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--color-text-muted);
+}
+
+.type-caption {
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: var(--color-text-subtle);
+}
+
+.reading-measure {
+  max-width: var(--measure-reading);
+}

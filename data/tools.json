@@ -1,0 +1,220 @@
+{
+  "tools": [
+    {
+      "slug": "jasper",
+      "name": "Jasper",
+      "tagline": "Brand-voice AI copywriting platform built for structured marketing workflows",
+      "categories": ["ai-writing", "solo-business-software"],
+      "pricingSummary": "Pro $69/mo ($59/mo billed annually); 7-day free trial",
+      "monthlyPrice": "$69/mo (Pro)",
+      "annualPrice": "$59/mo billed annually (Pro)",
+      "freePlan": "No permanent free plan; 7-day free trial on Pro",
+      "features": [
+        "Brand Voice and style guide training across client profiles",
+        "Campaign brief to multi-asset marketing workflows",
+        "Long-form document editor with tone and audience controls",
+        "Browser extension for drafting directly inside CMS and email",
+        "Built-in marketing templates for blogs, landing pages, and ads"
+      ],
+      "pros": [
+        "Consistent brand-voice memory when writing for multiple freelance clients",
+        "Structured campaign workflows reduce blank-page prompting overhead",
+        "Flat single-seat Pro pricing without enterprise seat minimums"
+      ],
+      "cons": [
+        "No permanent free tier—requires paid billing after the 7-day trial",
+        "Higher monthly cost than general-purpose AI chat subscriptions",
+        "Does not replace a workspace, client portal, or project tracker"
+      ],
+      "bestFor": "Freelance copywriters and solo marketers producing recurring client campaigns who need reliable brand-voice profiles.",
+      "skipIf": "You only need occasional AI copy or want a permanently free plan before paying.",
+      "officialUrl": "https://www.jasper.ai",
+      "affiliateUrl": "",
+      "hasAffiliate": false,
+      "verifiedOn": "2026-12-13",
+      "reviewed": false
+    },
+    {
+      "slug": "copy-ai",
+      "name": "Copy.ai",
+      "tagline": "Affordable AI chat for solo copywriting paired with enterprise GTM workflow automation",
+      "categories": ["ai-writing", "solo-business-software"],
+      "pricingSummary": "Chat $29/mo ($24/mo annual); Workflow plans from about $1,000/mo",
+      "monthlyPrice": "$29/mo (Chat)",
+      "annualPrice": "$24/mo billed annually (Chat); Workflows from ~$1,000/mo",
+      "freePlan": "Free Chat tier available with word and usage limits",
+      "features": [
+        "Conversational Chat workspace with multi-model flexibility",
+        "Infobase brand snippets and reusable prompt templates",
+        "Fast drafting for ad copy, cold outreach, and social posts",
+        "Multi-step GTM workflow builder (on enterprise Workflow plans)",
+        "Multi-language localization for client marketing assets"
+      ],
+      "pros": [
+        "Chat plan ($24/mo annual) costs less than half of Jasper Pro",
+        "Free tier lets solo operators evaluate output quality with zero upfront spend",
+        "Fast turnaround for short-form social, email sequences, and ad variations"
+      ],
+      "cons": [
+        "Automated Workflow plans jump steeply to around $1,000/mo",
+        "Long-form article editing is lighter than Jasper's campaign editor",
+        "Wide feature gap between solo Chat and enterprise Workflow tiers"
+      ],
+      "bestFor": "Solo consultants and indie founders who want affordable AI chat ($24–$29/mo) for short-form marketing and outreach copy.",
+      "skipIf": "You want automated multi-step Workflow pipelines on a solo freelancer budget.",
+      "officialUrl": "https://www.copy.ai",
+      "affiliateUrl": "",
+      "hasAffiliate": false,
+      "verifiedOn": "2026-12-13",
+      "reviewed": false
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "tagline": "Connected workspace for client portals, documentation, wikis, and flexible databases",
+      "categories": ["productivity-workspaces", "ai-writing", "solo-business-software"],
+      "pricingSummary": "Free plan available; Plus about $10/mo; Business about $18–$20/mo",
+      "monthlyPrice": "Free; Plus ~$10/mo; Business ~$18–$20/mo",
+      "annualPrice": "Plus ~$10/mo and Business ~$18–$20/mo (lower rates on annual billing)",
+      "freePlan": "Free plan for solo individuals with unlimited pages and blocks",
+      "features": [
+        "Modular block editor for SOPs, proposals, and knowledge wikis",
+        "Relational databases with Table, Kanban, Calendar, and Timeline views",
+        "Shareable client portals with per-page guest permissions",
+        "Optional Notion AI add-on for summarizing notes and drafting inline",
+        "Large community template ecosystem for solo CRMs and trackers"
+      ],
+      "pros": [
+        "Free individual tier covers core notes, wikis, and personal project boards",
+        "Polished, distraction-free surface for sharing deliverables with clients",
+        "Adapts easily from a personal second brain to a lightweight freelance CRM"
+      ],
+      "cons": [
+        "Requires setup time—blank workspaces do not enforce task structure",
+        "Lacks native billable time tracking and advanced sprint reporting",
+        "AI capabilities and advanced team controls increase monthly cost"
+      ],
+      "bestFor": "Freelance writers, designers, and solo consultants who want one calm hub for client portals, docs, and light project tracking.",
+      "skipIf": "You rely on built-in billable time tracking, strict recurring task rules, or complex Gantt dependencies.",
+      "officialUrl": "https://www.notion.so",
+      "affiliateUrl": "",
+      "hasAffiliate": false,
+      "verifiedOn": "2026-12-13",
+      "reviewed": false
+    },
+    {
+      "slug": "clickup",
+      "name": "ClickUp",
+      "tagline": "Structured project management hub with tasks, native time tracking, docs, and automations",
+      "categories": ["productivity-workspaces", "project-management", "solo-business-software"],
+      "pricingSummary": "Free plan available; Unlimited about $7/mo; Business about $12/mo",
+      "monthlyPrice": "Free; Unlimited ~$7/mo; Business ~$12/mo",
+      "annualPrice": "Unlimited ~$7/mo and Business ~$12/mo on annual billing",
+      "freePlan": "Free Forever plan with unlimited tasks and core project views",
+      "features": [
+        "Structured Spaces, Folders, Lists, and nested subtasks",
+        "Built-in native time tracking with billable hour flags",
+        "15+ views including List, Kanban Board, Calendar, and Gantt",
+        "Rule-based recurring task automations and deadline reminders",
+        "Integrated ClickUp Docs, Whiteboards, and client guest access"
+      ],
+      "pros": [
+        "Highly competitive paid pricing (~$7–$12/mo) with native time tracking",
+        "Strong recurring task automations and client deadline visibility",
+        "Consolidates task management, time logs, and project docs under one roof"
+      ],
+      "cons": [
+        "Dense interface and settings create a steeper setup curve for solo users",
+        "Document writing feels less refined than Notion's block canvas",
+        "High feature density can feel noisy if you only track simple to-dos"
+      ],
+      "bestFor": "Solo agencies, freelance developers, and retainer consultants managing overlapping deadlines and billable hours.",
+      "skipIf": "You prefer a minimal, calm writing-first workspace over dense task hierarchies.",
+      "officialUrl": "https://clickup.com",
+      "affiliateUrl": "",
+      "hasAffiliate": false,
+      "verifiedOn": "2026-12-13",
+      "reviewed": false
+    },
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT",
+      "tagline": "Check vendor site",
+      "categories": ["ai-writing"],
+      "pricingSummary": "Check vendor site",
+      "monthlyPrice": "Check vendor site",
+      "annualPrice": "Check vendor site",
+      "freePlan": "Check vendor site",
+      "features": ["Check vendor site"],
+      "pros": ["Check vendor site"],
+      "cons": ["Check vendor site"],
+      "bestFor": "Check vendor site",
+      "skipIf": "Check vendor site",
+      "officialUrl": "https://chatgpt.com",
+      "affiliateUrl": "",
+      "hasAffiliate": false,
+      "verifiedOn": "2026-12-13",
+      "reviewed": false
+    },
+    {
+      "slug": "claude",
+      "name": "Claude",
+      "tagline": "Check vendor site",
+      "categories": ["ai-writing"],
+      "pricingSummary": "Check vendor site",
+      "monthlyPrice": "Check vendor site",
+      "annualPrice": "Check vendor site",
+      "freePlan": "Check vendor site",
+      "features": ["Check vendor site"],
+      "pros": ["Check vendor site"],
+      "cons": ["Check vendor site"],
+      "bestFor": "Check vendor site",
+      "skipIf": "Check vendor site",
+      "officialUrl": "https://claude.ai",
+      "affiliateUrl": "",
+      "hasAffiliate": false,
+      "verifiedOn": "2026-12-13",
+      "reviewed": false
+    },
+    {
+      "slug": "rytr",
+      "name": "Rytr",
+      "tagline": "Check vendor site",
+      "categories": ["ai-writing"],
+      "pricingSummary": "Check vendor site",
+      "monthlyPrice": "Check vendor site",
+      "annualPrice": "Check vendor site",
+      "freePlan": "Check vendor site",
+      "features": ["Check vendor site"],
+      "pros": ["Check vendor site"],
+      "cons": ["Check vendor site"],
+      "bestFor": "Check vendor site",
+      "skipIf": "Check vendor site",
+      "officialUrl": "https://rytr.me",
+      "affiliateUrl": "",
+      "hasAffiliate": false,
+      "verifiedOn": "2026-12-13",
+      "reviewed": false
+    },
+    {
+      "slug": "writesonic",
+      "name": "Writesonic",
+      "tagline": "Check vendor site",
+      "categories": ["ai-writing"],
+      "pricingSummary": "Check vendor site",
+      "monthlyPrice": "Check vendor site",
+      "annualPrice": "Check vendor site",
+      "freePlan": "Check vendor site",
+      "features": ["Check vendor site"],
+      "pros": ["Check vendor site"],
+      "cons": ["Check vendor site"],
+      "bestFor": "Check vendor site",
+      "skipIf": "Check vendor site",
+      "officialUrl": "https://writesonic.com",
+      "affiliateUrl": "",
+      "hasAffiliate": false,
+      "verifiedOn": "2026-12-13",
+      "reviewed": false
+    }
+  ]
+}

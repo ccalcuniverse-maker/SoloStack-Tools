@@ -1,0 +1,8 @@
+{
+  "name": "SoloStack Tools",
+  "description": "Independent US-focused AI and productivity software comparisons for freelancers and solo businesses. Clear pricing, decision factors, and zero tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
